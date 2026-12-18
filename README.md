@@ -1,28 +1,87 @@
-<p align="center"><img src="screens/icon_2026-12-18.png" alt="高明建筑 · 高明WiFi检测仪 V1.1" width="106"></p>
+<p align="center"><img src="screens/v1.4/icon_2026-12-18.png" width="108" alt="高明建筑 · 高明WiFi检测仪 V1.4"></p>
 
 <h1 align="center">高明WiFi检测仪</h1>
 
-<p align="center"><strong>V1.1　·　Android 10 及以上　·　简体中文</strong><br>测网速，查网站响应，找出房间里的 Wi-Fi 弱信号区。</p>
+<p align="center"><strong>V1.4　·　Android 10 及以上　·　简体中文</strong><br>在家走一圈，找出 Wi-Fi 信号薄弱的位置。出门换用手机网络，照样能测网速和网站响应。</p>
 
-<p align="center"><a href="https://github.com/chinayuli888-hash/gaoming-wifi-meter/releases/download/v1.1/Gaoming-WiFi-Meter-1.1_2026-12-18.apk"><strong>下载 V1.1 安装包（618 KiB）</strong></a>　·　<a href="https://github.com/chinayuli888-hash/gaoming-wifi-meter/releases/tag/v1.1">发行说明与校验值</a>　·　<a href="#screens">完整界面图册</a></p>
+<p align="center"><a href="https://github.com/chinayuli888-hash/gaoming-wifi-meter/releases/download/v1.4/Gaoming-WiFi-Meter-1.4_2026-12-18.apk"><strong>下载 V1.4 安卓安装包（1.47 MiB）</strong></a>　·　<a href="https://github.com/chinayuli888-hash/gaoming-wifi-meter/releases/tag/v1.4">发行说明</a>　·　<a href="#verify">安装包校验</a></p>
 
-| 概览与测速入口 | 实时下载速度 | 国际网站与首响 |
-| :---: | :---: | :---: |
-| [<img src="screens/01-overview_2026-12-18.png" alt="概览与测速入口" width="260">](screens/01-overview_2026-12-18.png) | [<img src="screens/02-download_2026-12-18.png" alt="实时下载速度" width="260">](screens/02-download_2026-12-18.png) | [<img src="screens/03-international_2026-12-18.png" alt="国际网站与首响" width="260">](screens/03-international_2026-12-18.png) |
+[<img src="screens/v1.4/overview_2026-12-18.png" width="1040" alt="无边界热力图与相机辅助走测">](screens/v1.4/overview_2026-12-18.png)
 
+[第一次使用](#quick)　·　[自由走测](#walk)　·　[网络测速](#network)　·　[24 个网站](#sites)　·　[完整图册](#screens)　·　[权限与隐私](#privacy)
 
-**网速慢时，先判断问题出在哪一段。** 在「概览」看当前信号，点「一键测速」测到节点的上传和下载速度，再看哪些网站有响应。只想知道某个服务能否打开，选「只测网站」就能省去宽带测试流量。
+## V1.4 有哪些变化
+
+- **走到哪里，热力图就画到哪里。** 从脚下开始，沿走廊转弯、穿过房间或走回原处，画布随路线展开。无需提前画房间，也不用上传图纸。
+- **按当前网络显示一个测速按钮。** 在 Wi-Fi 和手机网络之间切换时，首页会更新按钮名称。使用移动数据前先确认流量。
+- **测速时保持页面稳定。** 进度、仪表和曲线在原位置更新，减少读数变化时的页面跳动。
+- **桌面图标增加 WiFi 字样。** 保留黑金配色、无线信号标志和「高明建筑」字标。
+
+<a id="quick"></a>
 
 ## 安装与首次使用
 
-1. 在 Android 手机上 [下载 APK](https://github.com/chinayuli888-hash/gaoming-wifi-meter/releases/download/v1.1/Gaoming-WiFi-Meter-1.1_2026-12-18.apk)，打开文件并按系统提示安装。部分系统会要求允许当前浏览器或文件管理器安装应用。安装完成后可关闭该权限。
-2. 进入「概览」。只测网站或网速可以直接操作。要查看附近的 Wi-Fi 名称与信道，点「授权并刷新」，允许使用期间的精确位置并打开系统定位。
-3. 点击「一键测速」。下载、上传完成后会自动检测三个分组。点站名查看三次响应，打开「仅异常」可集中复测。切换网络或离开前台会停止本轮检测。
-4. 到不同房间点「添加测点」，输入位置名。需要留档时，在右上角选择「检测报告与历史」，勾选所需栏目并导出 PDF 或 HTML。
+1. 在安卓手机上[下载签名 APK](https://github.com/chinayuli888-hash/gaoming-wifi-meter/releases/download/v1.4/Gaoming-WiFi-Meter-1.4_2026-12-18.apk)，打开文件并按系统提示安装。如需为浏览器或文件管理器临时允许安装应用，安装结束后可关闭该权限。
+2. 已有同签名旧版时，直接覆盖安装即可保留数据。V1.3 中保存的底图和测点可以从「Wi-Fi 热力图 → 记录」重新打开。
+3. 进入「概览」。查网速可直接点当前网络的测速按钮。查看 Wi-Fi 名称、附近网络与信道时，按提示允许使用期间的精确位置并开启系统定位。
+4. 想比较各房间的覆盖，连接家里的 Wi-Fi，点「Wi-Fi 热力图 → 开始走测」。只想比较两个固定位置，可以分别点「添加测点」并输入位置名。
 
-> 本仓库只发布安装包、截图和使用说明，应用源码不公开。请下载扩展名为 **.apk** 的文件。GitHub 自动附带的 Source code 压缩包仅含本页文档和图片。
+> **下载时请选择 .apk 文件。** 这是闭源发行仓库，只公开使用说明、图标、界面图片和签名安装包。GitHub 自动生成的 Source code 压缩包只包含仓库中的公开文档和图片。
 
-## V1.1 能查哪些网站
+<a id="walk"></a>
+
+## 不画户型图，怎样找出家里的弱信号区
+
+在路由器旁或门口选择一个容易记住的起点。按页面提示拿好手机，经过客厅、书桌和床头，转弯时让手机随身体转向。到经常卡顿的位置停下，点「补测此处」。结束后可拖动、缩放、复位，或导出 PNG。
+
+| 以脚下为起点 | 相机辅助走测 | 重新打开 29 个测点 |
+| :---: | :---: | :---: |
+| [<img src="screens/v1.4/start_2026-12-18.png" width="260" alt="以脚下为起点">](screens/v1.4/start_2026-12-18.png) | [<img src="screens/v1.4/camera-route_2026-12-18.png" width="260" alt="相机辅助走测">](screens/v1.4/camera-route_2026-12-18.png) | [<img src="screens/v1.4/resume_2026-12-18.png" width="260" alt="重新打开 29 个测点">](screens/v1.4/resume_2026-12-18.png) |
+
+**读图时先看圆点。** 圆点表示手机在该处报告的 Wi-Fi 信号强度。绿色较强，黄色居中，红色较弱。−50 dBm 比 −80 dBm 更强。渐变由邻近读数估算，远处留白表示缺少数据。算法没有模拟墙体衰减，隔墙两侧应分别采点。
+
+| 模拟读数与色阶示意 | 自动走测导出图 | 手动采点导出图 |
+| :---: | :---: | :---: |
+| [<img src="screens/v1.4/gradient_2026-12-18.png" width="260" alt="模拟读数与色阶示意">](screens/v1.4/gradient_2026-12-18.png) | [<img src="screens/v1.4/export-route_2026-12-18.png" width="260" alt="自动走测导出图">](screens/v1.4/export-route_2026-12-18.png) | [<img src="screens/v1.4/export-points_2026-12-18.png" width="260" alt="手动采点导出图">](screens/v1.4/export-points_2026-12-18.png) |
+
+上方第一张是用模拟读数绘制的颜色示意，后两张由应用在模拟器中导出。单色区域反映模拟器返回的固定信号值。导出图不含相机取景画面。
+
+### 按手机能力选择走测方式
+
+点「测量方式」可切换模式。「自动选择」会优先使用设备上已就绪的 AR 定位，支持运动感应时也可按步长推算，条件不足时可以手动采点。相机辅助可单独选择。
+
+| 方式 | 怎样拿手机 | 位置依据与局限 |
+| --- | --- | --- |
+| 传感器定位 | 平持，手机上沿朝前 | 通过方向、计步和步长推算相对位置。缺少计步器时可用加速度估步，长距离行走后可能有偏移。 |
+| 相机辅助 | 竖持，后置镜头朝前 | 在小窗里看前方与转向角度，按机身方向和步长估算位置。此模式不识别墙体。 |
+| AR 定位（试验） | 镜头朝前，缓慢移动 | 兼容手机可结合相机与运动传感器跟踪位置，尝试标出竖直平面。需要可用的 [Google Play AR 服务](https://developers.google.com/ar/develop/java/enable-arcore)。参考线不能用于建筑测绘或施工放样。 |
+| 手动采点 | 走到要测的位置 | 在画布点选对应位置，记录当前读数。无需开启相机。 |
+
+默认单步长为 0.7 米。若直走 10 步共 6.5 米，可在「更多 → 设备能力与步长 → 调整步长」填入 0.65 米。走测时请留意脚下。每份图最多 800 个点，本机最多保留 20 份图，重要记录建议及时导出。
+
+已有平面图也可以使用。在「更多 → 导入图片或 PDF」选择本地图片或未加密 PDF 首页，点选已知尺寸线的两端，按米填写长度，再到相应位置采点。
+
+<a id="network"></a>
+
+## Wi-Fi 和手机网络测速
+
+看「概览」中的网络名称和按钮即可确认本次使用的连接。系统默认网络是 Wi-Fi 时显示「Wi-Fi 一键测速」，换到移动数据后显示「手机网络测速」。双卡手机使用系统指定的上网卡。是否显示 4G 或 5G 取决于系统返回的信息。
+
+| Wi-Fi 概览 | 手机网络概览 | 移动流量确认 |
+| :---: | :---: | :---: |
+| [<img src="screens/v1.4/wifi-home_2026-12-18.png" width="260" alt="Wi-Fi 概览">](screens/v1.4/wifi-home_2026-12-18.png) | [<img src="screens/v1.4/mobile-home_2026-12-18.png" width="260" alt="手机网络概览">](screens/v1.4/mobile-home_2026-12-18.png) | [<img src="screens/v1.4/mobile-confirm_2026-12-18.png" width="260" alt="移动流量确认">](screens/v1.4/mobile-confirm_2026-12-18.png) |
+
+一键测速先测延迟、抖动、下载和上传，再检查 24 个网站。只想知道某个网页能否打开，选「只测网站」能省去大流量传输。切换网络或计费状态变化时会中止本轮测试，避免把两个网络的速度算在一起。VPN 和有线连接会标明当前路径。
+
+| 实时下载速度 | 手机网络测速 | 网站检测进度 |
+| :---: | :---: | :---: |
+| [<img src="screens/v1.4/wifi-speed_2026-12-18.png" width="260" alt="实时下载速度">](screens/v1.4/wifi-speed_2026-12-18.png) | [<img src="screens/v1.4/mobile-speed_2026-12-18.png" width="260" alt="手机网络测速">](screens/v1.4/mobile-speed_2026-12-18.png) | [<img src="screens/v1.4/mobile-sites_2026-12-18.png" width="260" alt="网站检测进度">](screens/v1.4/mobile-sites_2026-12-18.png) |
+
+图中的 Wi-Fi、5G 标识和测速读数来自 Android 模拟器，仅为操作示例。结果受测速节点、运营商线路和实时负载影响。这里测的是手机到互联网服务的连接表现。
+
+<a id="sites"></a>
+
+## 国内网站、国际网站和 AI 应用
 
 | 分组 | 预置检测对象 |
 | :--- | :--- |
@@ -30,14 +89,7 @@
 | 国际网站 | Google、YouTube、X、GitHub、维基百科、Instagram、Netflix、Telegram |
 | AI 应用 | ChatGPT、Gemini、Claude、Grok、DeepSeek、豆包、通义千问、Kimi |
 
-| 国内网站 | AI 应用 | YouTube 受限详情 |
-| :---: | :---: | :---: |
-| [<img src="screens/04-domestic_2026-12-18.png" alt="国内网站" width="260">](screens/04-domestic_2026-12-18.png) | [<img src="screens/05-ai_2026-12-18.png" alt="AI 应用" width="260">](screens/05-ai_2026-12-18.png) | [<img src="screens/06-youtube_2026-12-18.png" alt="YouTube 受限详情" width="260">](screens/06-youtube_2026-12-18.png) |
-
-| ChatGPT 三次响应 | 仅异常 | 集中复测异常项 |
-| :---: | :---: | :---: |
-| [<img src="screens/07-chatgpt_2026-12-18.png" alt="ChatGPT 三次响应" width="260">](screens/07-chatgpt_2026-12-18.png) | [<img src="screens/08-problems_2026-12-18.png" alt="仅异常" width="260">](screens/08-problems_2026-12-18.png) | [<img src="screens/09-retry-batch_2026-12-18.png" alt="集中复测异常项" width="260">](screens/09-retry-batch_2026-12-18.png) |
-
+每个网站请求三次，点站名可看单次响应和失败原因。「仅异常」方便集中复测。测速页右上角的时钟可回看最近 20 条记录。
 
 ### 怎么读结果
 
@@ -50,13 +102,96 @@
 | 网站首响 · ms | 从发起 HTTPS 请求到收到响应头的耗时，包含必要的建连和允许的跳转。每个站点测三次。至少两次成功，才计为「可访问」，取成功耗时的中位数。 |
 | 不稳定、访问受限、跳转待核 | 仅一次成功会标为不稳定。拒绝、限流或验证页面可能返回耗时。未确认的跳转会单列。超时、解析失败等没有收到响应时显示横线。 |
 
-**为什么 YouTube 有毫秒数，却显示「访问受限」？** 图中三次请求都收到了要求使用受支持浏览器的跳转，耗时分别为 2,197、404 和 412 ms。中位数是 412 ms，成功访问次数是 0。此处检查网页响应，视频播放、登录和 AI 对话仍需在相应应用中验证。
+**有毫秒数，为什么还会显示「访问受限」？** 网站即使拒绝访问、要求验证或跳转，也可能返回响应头。毫秒数表示收到回应的耗时。能否登录、播放视频或完成一次 AI 对话，还要在对应服务中确认。
 
 <a id="screens"></a>
 
 ## 完整界面图册
 
-全页共 **63 张应用运行截图**。上方展示概览、测速和三个网站分组。下方按使用场景展开，点任意图片查看原图。截图来自 Android 10 与 Android 17 模拟器，多轮测试的数值可能不同。AndroidWifi、虚拟设备地址和当次网速均为演示环境读数。
+全页共 **91 张应用运行截图**，其中 V1.4 新增 28 张，V1.1 保留 63 张。图标、概览海报、色阶示意与导出样例另计。点图片可看原图，点各组标题可展开。截图取自 Android 10 和 Android 17 模拟器，包含虚拟后摄及模拟步伐。
+
+### V1.4 · 走测与网络测速
+
+[起点、相机辅助和完成图](#walk)与 [Wi-Fi、手机测速和流量确认](#network)已在上方展示。下方按操作步骤补充走测设置、相机、记录和帮助页。
+
+<details>
+<summary><strong>选择定位方式、查看设备能力与调整步长</strong></summary>
+
+| 选择走测方式 | 查看走测能力 | 调整步长 |
+| :---: | :---: | :---: |
+| [<img src="screens/v1.4/mode_2026-12-18.png" width="260" alt="选择走测方式">](screens/v1.4/mode_2026-12-18.png) | [<img src="screens/v1.4/heat-device_2026-12-18.png" width="260" alt="查看走测能力">](screens/v1.4/heat-device_2026-12-18.png) | [<img src="screens/v1.4/heat-stride_2026-12-18.png" width="260" alt="调整步长">](screens/v1.4/heat-stride_2026-12-18.png) |
+
+</details>
+
+<details>
+<summary><strong>相机开启提示、实时取景与转向</strong></summary>
+
+| 相机开启提示 | 后置镜头取景 | 转弯与相对方向 |
+| :---: | :---: | :---: |
+| [<img src="screens/v1.4/camera-notice_2026-12-18.png" width="260" alt="相机开启提示">](screens/v1.4/camera-notice_2026-12-18.png) | [<img src="screens/v1.4/camera_2026-12-18.png" width="260" alt="后置镜头取景">](screens/v1.4/camera_2026-12-18.png) | [<img src="screens/v1.4/turn_2026-12-18.png" width="260" alt="转弯与相对方向">](screens/v1.4/turn_2026-12-18.png) |
+
+</details>
+
+<details>
+<summary><strong>传感器自动采点、转弯与断网提示</strong></summary>
+
+| 传感器自动采点 | 路线随行走延展 | 断开 Wi-Fi 后暂停采点 |
+| :---: | :---: | :---: |
+| [<img src="screens/v1.4/stride_2026-12-18.png" width="260" alt="传感器自动采点">](screens/v1.4/stride_2026-12-18.png) | [<img src="screens/v1.4/auto-fit_2026-12-18.png" width="260" alt="路线随行走延展">](screens/v1.4/auto-fit_2026-12-18.png) | [<img src="screens/v1.4/disconnect_2026-12-18.png" width="260" alt="断开 Wi-Fi 后暂停采点">](screens/v1.4/disconnect_2026-12-18.png) |
+
+</details>
+
+<details>
+<summary><strong>手动采点、平移补点与复位</strong></summary>
+
+| 手动采点 | 平移画布后补点 | 复位查看全图 |
+| :---: | :---: | :---: |
+| [<img src="screens/v1.4/manual_2026-12-18.png" width="260" alt="手动采点">](screens/v1.4/manual_2026-12-18.png) | [<img src="screens/v1.4/move_2026-12-18.png" width="260" alt="平移画布后补点">](screens/v1.4/move_2026-12-18.png) | [<img src="screens/v1.4/reset_2026-12-18.png" width="260" alt="复位查看全图">](screens/v1.4/reset_2026-12-18.png) |
+
+</details>
+
+<details>
+<summary><strong>更多菜单、历史记录与旧版示例平面图</strong></summary>
+
+| 热力图更多菜单 | 本机走测记录 | 打开旧版示例图纸 |
+| :---: | :---: | :---: |
+| [<img src="screens/v1.4/heat-menu_2026-12-18.png" width="260" alt="热力图更多菜单">](screens/v1.4/heat-menu_2026-12-18.png) | [<img src="screens/v1.4/heat-records_2026-12-18.png" width="260" alt="本机走测记录">](screens/v1.4/heat-records_2026-12-18.png) | [<img src="screens/v1.4/import_2026-12-18.png" width="260" alt="打开旧版示例图纸">](screens/v1.4/import_2026-12-18.png) |
+
+</details>
+
+<details>
+<summary><strong>小屏与横屏适配、权限帮助和版本信息</strong></summary>
+
+| 小屏显示 | 权限与使用帮助 | 关于 V1.4 |
+| :---: | :---: | :---: |
+| [<img src="screens/v1.4/compact_2026-12-18.png" width="260" alt="小屏显示">](screens/v1.4/compact_2026-12-18.png) | [<img src="screens/v1.4/permissions-help_2026-12-18.png" width="260" alt="权限与使用帮助">](screens/v1.4/permissions-help_2026-12-18.png) | [<img src="screens/v1.4/about_2026-12-18.png" width="260" alt="关于 V1.4">](screens/v1.4/about_2026-12-18.png) |
+
+[<img src="screens/v1.4/landscape_2026-12-18.png" width="860" alt="横屏时并排查看地图和控制项">](screens/v1.4/landscape_2026-12-18.png)
+
+</details>
+
+### V1.1 · 经典功能与操作示例
+
+以下保留 V1.1 完整图册，方便对照历史记录和常用功能。新版入口、测速按钮和热力图操作请以上方 V1.4 截图为准。各轮测试数据会随时间和网络状态变化。
+
+<details>
+<summary><strong>概览、网页响应、AI 应用及异常复测　·　9 张</strong></summary>
+
+| 概览与测速入口 | 实时下载速度 | 国际网站与首响 |
+| :---: | :---: | :---: |
+| [<img src="screens/01-overview_2026-12-18.png" alt="概览与测速入口" width="260">](screens/01-overview_2026-12-18.png) | [<img src="screens/02-download_2026-12-18.png" alt="实时下载速度" width="260">](screens/02-download_2026-12-18.png) | [<img src="screens/03-international_2026-12-18.png" alt="国际网站与首响" width="260">](screens/03-international_2026-12-18.png) |
+
+| 国内网站 | AI 应用 | YouTube 受限详情 |
+| :---: | :---: | :---: |
+| [<img src="screens/04-domestic_2026-12-18.png" alt="国内网站" width="260">](screens/04-domestic_2026-12-18.png) | [<img src="screens/05-ai_2026-12-18.png" alt="AI 应用" width="260">](screens/05-ai_2026-12-18.png) | [<img src="screens/06-youtube_2026-12-18.png" alt="YouTube 受限详情" width="260">](screens/06-youtube_2026-12-18.png) |
+
+| ChatGPT 三次响应 | 仅异常 | 集中复测异常项 |
+| :---: | :---: | :---: |
+| [<img src="screens/07-chatgpt_2026-12-18.png" alt="ChatGPT 三次响应" width="260">](screens/07-chatgpt_2026-12-18.png) | [<img src="screens/08-problems_2026-12-18.png" alt="仅异常" width="260">](screens/08-problems_2026-12-18.png) | [<img src="screens/09-retry-batch_2026-12-18.png" alt="集中复测异常项" width="260">](screens/09-retry-batch_2026-12-18.png) |
+
+**为什么 YouTube 有毫秒数，却显示「访问受限」？** 图中三次请求都收到了要求使用受支持浏览器的跳转，耗时分别为 2,197、404 和 412 ms。中位数是 412 ms，成功访问次数是 0。此处检查网页响应，视频播放、登录和 AI 对话仍需在相应应用中验证。
+
+</details>
 
 <details>
 <summary><strong>测速过程与记录</strong>　·　9 张</summary>
@@ -179,25 +314,32 @@
 
 </details>
 
-## 硬件、网络与隐私
+<a id="privacy"></a>
 
-- **兼容范围**　最低 Android 10（API 29），目标 Android 17（API 37）。同一 APK 不依赖特定 CPU 架构。已在两个端点系统的 x86_64 模拟器上安装验证，未逐款验证中间版本、厂商系统或真机。
+## 权限、数据与兼容性
+
+- **支持范围**　最低 Android 10（API 29），目标 Android 17（API 37）。同一安装包支持 arm64-v8a、armeabi-v7a、x86 和 x86_64。已在 Android 10、Android 17 模拟器安装并启动。各品牌真机的传感器精度、实际室内路线偏差及 AR 参考墙线仍待实地验证。
+- **相机与运动权限**　打开相机辅助或 AR 定位时才需要相机。使用硬件计步时按需申请身体活动权限。应用不录制、保存或上传相机画面。AR 模式使用的 Google Play AR 服务会独立处理传感器与设备数据，适用 [Google 隐私政策](https://policies.google.com/privacy)。其他模式无需安装该服务。
 - **无线能力**　可查看系统提供的 Wi-Fi 6、6 GHz、Wi-Fi 7、多链路及 320 MHz 信息。频段、测距与链路数据取决于手机、接入点和系统。附近网络可能是系统缓存。RTT 需要手机和接入点共同支持。
 - **设备发现**　按需申请附近设备或本地网络权限。服务发现仅列出主动公告的服务，DHCP 租约仅说明曾分配地址。它们都不能保证列出每一台在线设备。请仅用于有权管理的网络。
-- **流量与联网**　点「一键测速」后向 [Cloudflare 测速节点](https://github.com/cloudflare/speedtest) 分段下载最多 8 MiB、上传最多 4 MiB 测试数据。网站请求、重定向、协议和重传另耗流量。只测网站会跳过上述两项大流量传输。测速目标和网站可见常规请求与出口 IP。查询公网 IP 需要另行确认，使用 api64.ipify.org。
-- **本机记录**　应用无广告、无需账号。测速摘要最近 20 条保存在本机，支持清空。测点和报告保存在本机。应用不会自动上传扫描清单、测点或报告。导出默认隐藏 IP 与 MAC 地址，仍可能含网络名、设备名和房间名，请在分享前检查。
+- **流量与联网**　完整测速会向 [Cloudflare 测速节点](https://github.com/cloudflare/speedtest) 分段下载最多 8 MiB、上传最多 4 MiB 测试数据。网站请求、重定向、协议和重传另耗流量。只测网站会跳过上述两项大流量传输。测速目标和网站可见常规请求与出口 IP。查询公网 IP 需要另行确认，使用 api64.ipify.org。
+- **本机记录**　应用无广告、无需账号，最近 20 条测速摘要、现场测点、走测图和报告保存在本机。应用不会自动上传扫描清单、测点或报告。PDF 和 HTML 报告默认隐藏 IP 与 MAC 地址。图纸、网络名、设备名或房间名也可能涉及隐私，分享前请自行检查。
 - **标识说明**　站点名称与标识仅用于识别检测对象，归各自权利人所有。图标来源包括 [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md) 与 [Lobe Icons](https://github.com/lobehub/lobe-icons/blob/master/LICENSE)，相关声明见「关于高明WiFi检测仪」。厂商匹配采用本地 IEEE MA-L 登记表，随机地址可能无法匹配。
+
+<a id="verify"></a>
 
 ## 安装包核验
 
 | 项目 | 内容 |
 | :--- | :--- |
-| 发行版本 | [V1.1 · 2026-12-18](https://github.com/chinayuli888-hash/gaoming-wifi-meter/releases/tag/v1.1) |
-| 文件 | [Gaoming-WiFi-Meter-1.1_2026-12-18.apk](https://github.com/chinayuli888-hash/gaoming-wifi-meter/releases/download/v1.1/Gaoming-WiFi-Meter-1.1_2026-12-18.apk) |
+| 发行版本 | [V1.4 · 2026-12-18](https://github.com/chinayuli888-hash/gaoming-wifi-meter/releases/tag/v1.4) |
+| 文件 | [Gaoming-WiFi-Meter-1.4_2026-12-18.apk](https://github.com/chinayuli888-hash/gaoming-wifi-meter/releases/download/v1.4/Gaoming-WiFi-Meter-1.4_2026-12-18.apk) |
 | 包名 | `cn.gaoming.wifimeter` |
-| 版本码 | 11 |
-| 大小 | 633,068 字节 |
-| SHA-256 | `810c1050bb9f8070700396835e65de6bf358f74d863be1f674d0990df92335db` |
+| 版本码 | 14 |
+| 大小 | 1,539,117 字节 |
+| SHA-256 | `614abc598958e0b0ac6cb83cb3845c241c7773d2610cdf433c118b0fca3354fe` |
 | 签名证书 SHA-256 | `47257884054a145c92221d37790397cb63a5b8c5a2c2a7c0a3c51663cf7857eb` |
+
+[查看所有版本](https://github.com/chinayuli888-hash/gaoming-wifi-meter/releases)　·　[上一公开版 V1.1](https://github.com/chinayuli888-hash/gaoming-wifi-meter/releases/tag/v1.1)　·　[V1.1 原始说明与图册](https://github.com/chinayuli888-hash/gaoming-wifi-meter/tree/v1.1#readme)
 
 如遇安装或显示问题，可在 [问题反馈](https://github.com/chinayuli888-hash/gaoming-wifi-meter/issues) 中提供机型、Android 版本和操作步骤。请先遮挡网络名称、地址、设备标识与个人信息。
